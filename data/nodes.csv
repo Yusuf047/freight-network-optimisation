@@ -1,0 +1,14 @@
+node,type,location,quantity
+P1,plant,Melbourne,300
+P2,plant,Geelong,250
+P3,plant,Ballarat,220
+P4,plant,Bendigo,200
+P5,plant,Shepparton,180
+T1,hub,Truganina,0
+T2,hub,Dandenong South,0
+R1,retail,Melbourne CBD,180
+R2,retail,Werribee,120
+R3,retail,Frankston,150
+R4,retail,Ballarat,140
+R5,retail,Bendigo,130
+R6,retail,Traralgon,170

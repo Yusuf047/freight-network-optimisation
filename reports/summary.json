@@ -1,0 +1,19 @@
+{
+  "base_cost": 328805.0,
+  "closed_routes": [
+    "P3-T1",
+    "T2-R6"
+  ],
+  "disrupted_feasible": true,
+  "base_hub_units": {
+    "T1": 570.0,
+    "T2": 320.0
+  },
+  "disrupted_cost": 364385.0,
+  "increase": 35580.0,
+  "increase_pct": 10.82,
+  "disrupted_hub_units": {
+    "T1": 740.0,
+    "T2": 150.0
+  }
+}

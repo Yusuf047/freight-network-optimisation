@@ -1,0 +1,12 @@
+node,meaning,dollars_per_unit
+P1,cost change per extra unit of capacity,-381.0
+P2,cost change per extra unit of capacity,-228.0
+P3,cost change per extra unit of capacity,-140.25
+P4,cost change per extra unit of capacity,0.0
+P5,cost change per extra unit of capacity,0.0
+R1,cost to serve one more unit of demand,432.5
+R2,cost to serve one more unit of demand,414.5
+R3,cost to serve one more unit of demand,526.0
+R4,cost to serve one more unit of demand,619.25
+R5,cost to serve one more unit of demand,760.0
+R6,cost to serve one more unit of demand,817.5
